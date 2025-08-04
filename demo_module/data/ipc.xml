@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="ipc_2024" model="documents.document">
+      <field name="name">IPC Ejemplo 2024</field>
+      <field name="datas">Enero: 0.5%
+Febrero: 0.6%
+Marzo: 0.7%</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+  </data>
+</odoo>
+*** End Patch

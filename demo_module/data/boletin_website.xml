@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="boletin_unidades_torre_coral" model="documents.document">
+      <field name="name">Boletín Unidades Torre Coral</field>
+      <field name="datas">&lt;html&gt;&lt;body&gt;&lt;h2&gt;Unidades Disponibles Torre Coral&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Unidad 2A - $1,200,000&lt;/li&gt;&lt;li&gt;Unidad 3B - $950,000&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+    <record id="template_info_torre_coral" model="documents.document">
+      <field name="name">Template Info Torre Coral</field>
+      <field name="datas">&lt;html&gt;&lt;body&gt;&lt;h2&gt;Ficha Técnica Torre Coral&lt;/h2&gt;&lt;p&gt;Proyecto residencial con unidades de lujo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+  </data>
+</odoo>
+*** End Patch

@@ -1,0 +1,6 @@
+Métrica,Valor/Fórmula,Alerta
+Total Presupuestado,=SUM(G2:G100),
+Total Ejecutado,=SUM(H2:H100),
+% Avance Global,=H101/G101*100,SI(H101/G101*100<60,"ALERTA: Bajo avance","OK")
+Diferencia Global,=G101-H101,SI(G101-H101>0.2*G101,"ALERTA: Sobrecosto","OK")
+Partida con menor avance,=INDEX(B2:B100, MATCH(MIN(I2:I100), I2:I100, 0)),SI(MIN(I2:I100)<30,"ALERTA: Revisar partida","OK")

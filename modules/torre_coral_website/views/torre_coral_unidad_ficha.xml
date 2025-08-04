@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <template id="torre_coral_unidad_ficha" inherit_id="website_sale.product">
+    <xpath expr="//div[@id='product_details']" position="inside">
+      <t t-set="unidad_code" t-value="product.default_code"/>
+      <div class="card mt-3 p-3" style="background:#f8f9fa;">
+        <h4>Información de la Unidad</h4>
+        <ul>
+          <li><strong>Precio:</strong> <t t-esc="product.list_price"/> RD$</li>
+          <li><strong>Estado:</strong> <t t-esc="product.x_estado_venta or 'N/A'"/></li>
+          <li><strong>Fecha de entrega:</strong> <t t-esc="product.x_fecha_entrega or 'N/A'"/></li>
+        </ul>
+        <a t-att-href="'/documents/torre_coral/ficha_tecnica_unidad_%s.txt' % unidad_code"
+           target="_blank"
+           class="btn btn-primary mt-2">
+          Descargar ficha técnica
+        </a>
+      </div>
+    </xpath>
+  </template>
+</odoo>

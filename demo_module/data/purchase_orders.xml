@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="po_varilla" model="purchase.order">
+      <field name="partner_id" search="[('name','=','Ferretería Nacional')]"></field>
+      <field name="date_order">2025-08-05</field>
+      <field name="origin">Torre Coral</field>
+      <field name="order_line" eval="[(0,0,{'product_id': ref('product_varilla'), 'product_qty': 5000, 'price_unit': 50})]"/>
+      <field name="state">purchase</field>
+    </record>
+  </data>
+</odoo>

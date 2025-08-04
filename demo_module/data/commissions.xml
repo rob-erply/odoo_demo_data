@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="commission_rule_1" model="commission.rule">
+      <field name="name">Comisión estándar</field>
+      <field name="percentage">3.0</field>
+      <field name="active">True</field>
+    </record>
+    <record id="commission_rule_2" model="commission.rule">
+      <field name="name">Comisión premium</field>
+      <field name="percentage">4.5</field>
+      <field name="active">True</field>
+    </record>
+    <record id="commission_agent_1" model="commission.agent">
+      <field name="name">Agente Demo 1</field>
+      <field name="rule_id" ref="commission_rule_1"/>
+    </record>
+    <record id="commission_agent_2" model="commission.agent">
+      <field name="name">Agente Demo 2</field>
+      <field name="rule_id" ref="commission_rule_2"/>
+    </record>
+  </data>
+</odoo>
+*** End Patch

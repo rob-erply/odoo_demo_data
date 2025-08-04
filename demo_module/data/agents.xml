@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="agente_demo_1" model="res.partner">
+      <field name="name">Agente Demo 1</field>
+      <field name="email">agente1@demo.com</field>
+      <field name="phone">555-1111</field>
+      <field name="is_company">False</field>
+    </record>
+    <record id="agente_demo_2" model="res.partner">
+      <field name="name">Agente Demo 2</field>
+      <field name="email">agente2@demo.com</field>
+      <field name="phone">555-2222</field>
+      <field name="is_company">False</field>
+    </record>
+  </data>
+</odoo>
+*** End Patch

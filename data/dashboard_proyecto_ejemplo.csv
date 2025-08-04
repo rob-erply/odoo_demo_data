@@ -1,0 +1,7 @@
+Métrica,Valor/Fórmula
+Total Presupuestado,=SUM(G2:G100)
+Total Ejecutado,=SUM(H2:H100)
+% Avance Global,=H101/G101*100
+Diferencia Global,=G101-H101
+Partida con mayor avance,=INDEX(B2:B100, MATCH(MAX(I2:I100), I2:I100, 0))
+Partida con menor avance,=INDEX(B2:B100, MATCH(MIN(I2:I100), I2:I100, 0))

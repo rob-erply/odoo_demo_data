@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="doc_checklist_movimiento_tierra" model="documents.document">
+      <field name="name">Checklist Movimiento de Tierra</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+      <field name="datas" type="base64">Q2hlY2tsaXN0IGRlIFRhcmVhOiBNb3ZpbWllbnRvIGRlIFRpZXJyYQoKLSBbIF0gTGltcGllemEgZGUgdGVycmVubwotIFsgXSBDesG8cmNlIHkgcmV0aXJvIGRlIGVzY29tYnJvcyAKLSBbIF0gTml2ZWxhY2nDs24KLSBbIF0gRXhjdmFjacOzbiBzZWfDs24gcGxhbm9zCi0gWyBdIENvbXBhY3RhY2nDs24KLSBbIF0gUmV2aXNpw7NuIHRlY25pY2EgWSBmaXJtYSByZXNwb25zYWJsZQotIFsgXSBBZGp1bnRhciBmb3RvcyB5IHBsYW5vcw==</field>
+    </record>
+  </data>
+</odoo>

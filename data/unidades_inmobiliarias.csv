@@ -1,0 +1,4 @@
+name,proyecto,tipo_unidad,metros_cuadrados,habitaciones,nivel,fecha_entrega,estado_venta,precio,etiquetas,documentos,imagen,descripcion
+Unidad 2A,Torre Coral,Apto,120,3,2,2025-12-01,Disponible,5250000,"Vista al mar;Esquina","/documents/torre_coral/unidad_2a/","/documents/torre_coral/unidad_2a/render.jpg","Apartamento con vista al mar, 3 habitaciones, nivel 2, entrega diciembre 2025."
+Unidad 3B,Torre Coral,Apto,110,2,3,2025-12-15,Reservado,5100000,"Vista al mar","/documents/torre_coral/unidad_3b/","/documents/torre_coral/unidad_3b/render.jpg","Apartamento de 2 habitaciones, nivel 3, reservado, entrega diciembre 2025."
+Unidad PH1,Torre Coral,Penthouse,250,4,PH,2026-01-10,Vendido,9800000,"Penthouse;Vista al mar","/documents/torre_coral/unidad_ph1/","/documents/torre_coral/unidad_ph1/render.jpg","Penthouse de lujo, 4 habitaciones, vista panorámica, entrega enero 2026."

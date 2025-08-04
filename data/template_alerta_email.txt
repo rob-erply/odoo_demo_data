@@ -1,0 +1,15 @@
+Asunto: Alerta de avance en proyecto inmobiliario
+
+Estimado/a [[ user.name ]],
+
+Se ha detectado una alerta en el dashboard de presupuesto del proyecto:
+
+- Partida: [[ partida_name ]]
+- Avance actual: [[ avance ]]%
+- Diferencia presupuestaria: [[ diferencia ]]
+- Estado: [[ alerta ]]
+
+Por favor, revise la partida y tome las acciones necesarias.
+
+Saludos,
+Equipo de Proyectos

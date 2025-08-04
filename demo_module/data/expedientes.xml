@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="expediente_2a" model="documents.document">
+      <field name="name">Expediente Unidad 2A</field>
+      <field name="datas">Cliente: Cliente Demo 1
+Unidad: 2A
+Contrato: Promesa de compra</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+    <record id="expediente_3b" model="documents.document">
+      <field name="name">Expediente Unidad 3B</field>
+      <field name="datas">Cliente: Cliente Demo 2
+Unidad: 3B
+Contrato: Promesa de compra</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+  </data>
+</odoo>
+*** End Patch

@@ -1,0 +1,7 @@
+Nivel,Partida,Material,Equipo,Mano de obra,Unidad,Presupuestado,Ejecutado,Avance (%)
+General,Excavación,Tierra,Retroexcavadora,Operador,m3,50000,50000,100
+General,Concreto,Concreto premezclado,Mezcladora,Albañil,m3,120000,90000,75
+Piso 1,Instalación eléctrica,Cable,Equipo eléctrico,Electricista,ml,30000,15000,50
+Piso 2,Pintura,Pintura acrílica,Equipo de pintura,Pintor,m2,20000,10000,50
+Unidad 2A,Acabados,Cerámica,Equipo de corte,Obrero,m2,15000,5000,33
+Unidad PH1,Puertas,Madera,Equipo carpintería,Carpintero,u,25000,0,0

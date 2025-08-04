@@ -1,0 +1,15 @@
+Asunto: Reporte semanal de avance de obra
+
+Estimado/a [[ user.name ]],
+
+Adjunto encontrará el reporte actualizado de avance físico y financiero del proyecto Torre Coral.
+
+Principales métricas:
+- Avance global físico: [[ avance_global_fisico ]]%
+- Avance global financiero: [[ avance_global_financiero ]]%
+- Tareas críticas: [[ tareas_criticas ]]
+
+Consulte el archivo adjunto para el detalle por tarea y responsable.
+
+Saludos,
+Equipo de Proyectos

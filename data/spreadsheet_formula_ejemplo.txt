@@ -1,0 +1,23 @@
+# Fórmulas para Spreadsheet Odoo
+
+# 1. Ajuste IPC sobre cuota mensual
+# Suponiendo que la cuota base está en la celda B2 y el IPC acumulado en C2:
+=B2 * (1 + C2/100)
+
+# 2. Comisión sobre inicial pagado
+# Suponiendo que el inicial está en D2 y el porcentaje en E2:
+=D2 * (E2/100)
+
+# 3. Comisión sobre cuota cobrada a tiempo
+# Suponiendo que la cuota está en F2 y el porcentaje en G2:
+=F2 * (G2/100)
+
+# 4. Cálculo de cuotas mensuales durante la obra
+# Suponiendo que el monto total de cuotas está en H2 y el número de meses en I2:
+=H2 / I2
+
+# 5. Cálculo de monto financiado por el banco
+# Suponiendo que el precio total está en J2 y el porcentaje financiado en K2:
+=J2 * (K2/100)
+
+# Puedes copiar estas fórmulas en tu hoja de cálculo Odoo y vincularlas a los datos importados de los CSV.

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="budget_fundaciones" model="account.analytic.line">
+      <field name="name">Fundaciones</field>
+      <field name="unit_amount">120</field>
+      <field name="amount">384000</field>
+      <field name="product_id" search="[('name','=','Fundaciones')]"></field>
+      <field name="account_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+    <record id="budget_varilla" model="account.analytic.line">
+      <field name="name">Varilla #4</field>
+      <field name="unit_amount">5000</field>
+      <field name="amount">250000</field>
+      <field name="product_id" search="[('name','=','Varilla #4')]"></field>
+      <field name="account_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+    <record id="budget_mano_obra" model="account.analytic.line">
+      <field name="name">Mano de obra</field>
+      <field name="unit_amount">300</field>
+      <field name="amount">60000</field>
+      <field name="product_id" search="[('name','=','Mano de obra')]"></field>
+      <field name="account_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+  </data>
+</odoo>
+*** End Patch

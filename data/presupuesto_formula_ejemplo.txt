@@ -1,0 +1,17 @@
+# Fórmulas para comparar ejecutado vs presupuestado y avance en Odoo Spreadsheet
+
+# 1. Avance (%)
+# Suponiendo que el ejecutado está en H2 y el presupuestado en G2:
+=H2/G2*100
+
+# 2. Diferencia entre ejecutado y presupuestado
+=G2-H2
+
+# 3. Suma total presupuestado
+=SUM(G2:G100)
+
+# 4. Suma total ejecutado
+=SUM(H2:H100)
+
+# 5. Gráfico de avance
+# Selecciona las columnas de Partida y Avance (%) y crea un gráfico de barras en Odoo Spreadsheet.

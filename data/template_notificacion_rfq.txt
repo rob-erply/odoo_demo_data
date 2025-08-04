@@ -1,0 +1,16 @@
+Asunto: Solicitud de compra pendiente de validación
+
+Estimado/a [[ user.name ]],
+
+Se ha generado una nueva solicitud de compra:
+
+- Producto: [[ producto ]]
+- Cantidad: [[ cantidad ]] [[ unidad ]]
+- Proyecto: [[ proyecto ]]
+- Ubicación: [[ ubicacion ]]
+- Estado: Pendiente de validación técnica
+
+Por favor, revise y valide la solicitud en el sistema.
+
+Saludos,
+Equipo de Compras

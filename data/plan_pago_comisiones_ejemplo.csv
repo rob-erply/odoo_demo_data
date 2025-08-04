@@ -1,0 +1,4 @@
+Concepto,Monto,% sobre total,Meses,Cuota mensual,IPC (%),Ajuste IPC,Comisión (%),Comisión,Financiado Banco
+Inicial (firma contrato),525000,10,, , , ,3,=B2*I2/100,
+Cuotas durante obra,1050000,20,24,=B3/D3,2.5,=E3*(1+F3/100),1,=E3*H3/100,
+Financiado por banco,3675000,70,,, , , , ,=B4

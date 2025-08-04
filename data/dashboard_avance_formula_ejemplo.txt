@@ -1,0 +1,13 @@
+# Fórmulas para dashboard de avance en Odoo Spreadsheet
+
+# 1. Avance global físico
+=SUM(B2:B100)/COUNTA(B2:B100)
+
+# 2. Avance global financiero
+=SUM(C2:C100)/COUNTA(C2:C100)
+
+# 3. Gráfico comparativo
+# Selecciona las columnas “Tarea”, “% avance físico” y “% avance financiero” y crea un gráfico de barras agrupadas.
+
+# 4. Resaltar tareas con bajo avance
+# Formato condicional: si “% avance físico” < 30%, resalta en rojo.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+    <record id="checklist_tarea_1" model="documents.document">
+      <field name="name">Checklist Tarea Fundaciones</field>
+      <field name="datas">Checklist:
+- Revisar planos
+- Confirmar materiales
+- Validar equipo
+- Registrar avance</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+    <record id="template_alerta_email" model="documents.document">
+      <field name="name">Template Alerta Email</field>
+      <field name="datas">Asunto: Alerta de avance
+Estimado cliente, su proyecto ha avanzado a la siguiente etapa.</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+    <record id="template_reporte_avance_email" model="documents.document">
+      <field name="name">Template Reporte Avance Email</field>
+      <field name="datas">Asunto: Reporte de avance
+Adjunto encontrará el reporte de avance de su proyecto.</field>
+      <field name="folder_id" search="[('name','=','Torre Coral')]"></field>
+    </record>
+  </data>
+</odoo>

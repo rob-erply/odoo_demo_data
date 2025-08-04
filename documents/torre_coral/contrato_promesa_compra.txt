@@ -1,0 +1,17 @@
+CONTRATO DE PROMESA DE COMPRA
+
+Entre: [[ partner_name ]] (comprador)
+Y: Torre Coral S.A. (vendedor)
+
+Unidad: [[ unidad_name ]]
+Precio: [[ precio ]]
+Fecha de entrega: [[ fecha_entrega ]]
+
+Condiciones:
+- Reserva: [[ reserva ]]
+- Pago inicial: [[ pago_inicial ]]
+- Cronograma de pagos: [[ cronograma_pagos ]]
+
+Firmas:
+_________________________        _________________________
+Comprador                        Vendedor

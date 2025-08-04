@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reporte de Avance de Obra</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .metricas { margin-bottom: 20px; }
+    .critica { color: #d9534f; font-weight: bold; }
+    .grafico { margin: 30px 0; }
+  </style>
+</head>
+<body>
+  <h2>Reporte Semanal de Avance – Proyecto Torre Coral</h2>
+  <div class="metricas">
+    <p><strong>Avance global físico:</strong> [[ avance_global_fisico ]]%</p>
+    <p><strong>Avance global financiero:</strong> [[ avance_global_financiero ]]%</p>
+    <p><strong>Tareas críticas:</strong> <span class="critica">[[ tareas_criticas ]]</span></p>
+  </div>
+  <div class="grafico">
+    <!-- Aquí se insertan los gráficos exportados desde Odoo Spreadsheet -->
+    <img src="cid:grafico_avance" alt="Gráfico de avance" style="width:100%;max-width:600px;" />
+  </div>
+  <p>Consulte el archivo adjunto para el detalle por tarea y responsable.</p>
+  <footer>
+    <p>Equipo de Proyectos – CP Construcciones</p>
+  </footer>
+</body>
+</html>

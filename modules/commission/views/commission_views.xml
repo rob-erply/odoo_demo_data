@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <record id="view_commission_tree" model="ir.ui.view">
+    <field name="name">commission.management.tree</field>
+    <field name="model">commission.management</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="agent_id"/>
+        <field name="sale_order_id"/>
+        <field name="invoice_id"/>
+        <field name="unit_id"/>
+        <field name="amount"/>
+        <field name="date"/>
+        <field name="state"/>
+      </tree>
+    </field>
+  </record>
+
+  <record id="view_commission_form" model="ir.ui.view">
+    <field name="name">commission.management.form</field>
+    <field name="model">commission.management</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <field name="name"/>
+            <field name="agent_id"/>
+            <field name="sale_order_id"/>
+            <field name="invoice_id"/>
+            <field name="unit_id"/>
+            <field name="amount"/>
+            <field name="date"/>
+            <field name="state"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <menuitem id="menu_commission_root" name="Comisiones" sequence="10"/>
+  <menuitem id="menu_commission_management" name="Gestión de Comisiones" parent="menu_commission_root" action="action_commission_management" sequence="20"/>
+
+  <record id="action_commission_management" model="ir.actions.act_window">
+    <field name="name">Comisiones</field>
+    <field name="res_model">commission.management</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+</odoo>
